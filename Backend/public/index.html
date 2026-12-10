@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Redline Cab Co. Dispatch</title>
+<style>
+:root { color-scheme:light; font-family:ui-monospace,Menlo,monospace; color:#272421; background:#f7f3e7 }
+body { margin:12vh auto; max-width:32rem; padding:24px }
+header { border-top:12px solid #c33b2a; padding-top:20px; letter-spacing:.12em }
+h1 { font:900 3rem/1 system-ui,sans-serif; text-transform:uppercase; margin:24px 0 }
+output { display:block; line-height:1.55; border-block:1px solid; padding:16px 0 }
+</style>
+<header>REDLINE CAB CO. / RADIO</header>
+<h1>Port Mercer dispatch</h1>
+<output aria-live="polite">Tuning to Downtown…</output>
+<script>
+const status = document.querySelector('output')
+const radio = new WebSocket((location.protocol === 'https:' ? 'wss://' : 'ws://') + location.host + '/radio/v1')
+radio.onmessage = event => {
+  const report = JSON.parse(event.data)
+  status.textContent = report.district + ' · ' + report.headline + ' — ' + report.detail
+}
+radio.onclose = () => { status.textContent = 'Radio disconnected. Reload to tune in again.' }
+</script>
+</html>

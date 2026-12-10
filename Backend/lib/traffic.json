@@ -1,0 +1,282 @@
+{
+  "downtown": {
+    "name": "Downtown",
+    "reports": [
+      {
+        "headline": "All green on Market",
+        "detail": "Lights are in sequence along Market Street. Cross-town cabs have a clean run.",
+        "delayMinutes": 0,
+        "fareBonus": 0
+      },
+      {
+        "headline": "Theater doors open",
+        "detail": "A matinee just let out. The curb outside the Grand is filling with passengers.",
+        "delayMinutes": 2,
+        "fareBonus": 5
+      },
+      {
+        "headline": "Canal bridge lifting",
+        "detail": "The bridge is up for a tugboat. Leave a few extra minutes for westbound fares.",
+        "delayMinutes": 4,
+        "fareBonus": 7
+      },
+      {
+        "headline": "Office rush at Union",
+        "detail": "A conference has ended early. Dispatch is adding a pickup bonus downtown.",
+        "delayMinutes": 1,
+        "fareBonus": 4
+      },
+      {
+        "headline": "Street sweep cleared",
+        "detail": "The last sweeper has turned off Ninth. Both downtown lanes are back in service.",
+        "delayMinutes": 0,
+        "fareBonus": 2
+      }
+    ]
+  },
+  "docks": {
+    "name": "East Docks",
+    "reports": [
+      {
+        "headline": "Ferry now unloading",
+        "detail": "An arriving ferry has filled the taxi stand on Pier Six. Extra pickups are paying today.",
+        "delayMinutes": 2,
+        "fareBonus": 7
+      },
+      {
+        "headline": "Quay road clear",
+        "detail": "Dock crews have opened the river lane. The road from the fish market is moving well.",
+        "delayMinutes": 0,
+        "fareBonus": 0
+      },
+      {
+        "headline": "Freight crossing down",
+        "detail": "A long freight train is crossing Wharf Road. Allow time at the signal.",
+        "delayMinutes": 4,
+        "fareBonus": 6
+      },
+      {
+        "headline": "Morning fish auction",
+        "detail": "Buyers and crates are crowding the harbor gates. Dispatch has raised the dock fare.",
+        "delayMinutes": 3,
+        "fareBonus": 5
+      },
+      {
+        "headline": "Last launch ashore",
+        "detail": "The evening crew needs rides inland. A row of hand signals is waiting at the gate.",
+        "delayMinutes": 1,
+        "fareBonus": 4
+      }
+    ]
+  },
+  "midtown": {
+    "name": "Midtown",
+    "reports": [
+      {
+        "headline": "Central station rush",
+        "detail": "Two trains have arrived together. Meter bonuses are running around Central Station.",
+        "delayMinutes": 2,
+        "fareBonus": 6
+      },
+      {
+        "headline": "Library lane reopened",
+        "detail": "Road crews have packed up their cones near the library. Cabs can use the full lane.",
+        "delayMinutes": 0,
+        "fareBonus": 0
+      },
+      {
+        "headline": "Avenue bus delayed",
+        "detail": "A stalled bus is holding the inner lane. Drivers are getting through on the outside.",
+        "delayMinutes": 3,
+        "fareBonus": 4
+      },
+      {
+        "headline": "Convention changeover",
+        "detail": "The exhibitors are checking out. Look for garment bags at the hotel entrance.",
+        "delayMinutes": 1,
+        "fareBonus": 5
+      },
+      {
+        "headline": "Lunch crowd crossing",
+        "detail": "Midtown crossings are busy with the lunch crowd. Give pedestrians the full light.",
+        "delayMinutes": 2,
+        "fareBonus": 3
+      }
+    ]
+  },
+  "gardens": {
+    "name": "Glass Gardens",
+    "reports": [
+      {
+        "headline": "Orchid show closes",
+        "detail": "The greenhouse is closing for the evening. Visitors with flowers need careful rides.",
+        "delayMinutes": 1,
+        "fareBonus": 5
+      },
+      {
+        "headline": "Palm drive open",
+        "detail": "The gardeners have cleared Palm Drive. All gates are open for the afternoon.",
+        "delayMinutes": 0,
+        "fareBonus": 0
+      },
+      {
+        "headline": "Garden wedding party",
+        "detail": "Guests are gathering beside the conservatory. The drop-off loop is backed up.",
+        "delayMinutes": 3,
+        "fareBonus": 7
+      },
+      {
+        "headline": "Cyclists on the green",
+        "detail": "A cycling club is passing the garden wall. Approach the next crossings slowly.",
+        "delayMinutes": 2,
+        "fareBonus": 3
+      },
+      {
+        "headline": "Rain on greenhouse row",
+        "detail": "A shower has sent the glasshouse visitors running for cover. Cabs are in demand.",
+        "delayMinutes": 2,
+        "fareBonus": 6
+      }
+    ]
+  },
+  "heights": {
+    "name": "Beacon Heights",
+    "reports": [
+      {
+        "headline": "Lookout dinner rush",
+        "detail": "The hilltop restaurants are seating guests. Expect a wait at the balcony turn.",
+        "delayMinutes": 2,
+        "fareBonus": 7
+      },
+      {
+        "headline": "Hill route clear",
+        "detail": "Fog has lifted from Beacon Heights. The hillside junctions are running on time.",
+        "delayMinutes": 0,
+        "fareBonus": 0
+      },
+      {
+        "headline": "Cable car suspended",
+        "detail": "The cable car is parked for an inspection. Visitors need cabs down the hill.",
+        "delayMinutes": 2,
+        "fareBonus": 8
+      },
+      {
+        "headline": "One lane on Ridge",
+        "detail": "A moving van is occupying the inside bend on Ridge Road. Pass with care.",
+        "delayMinutes": 3,
+        "fareBonus": 4
+      },
+      {
+        "headline": "Observatory just closed",
+        "detail": "A stargazing session has ended. The observatory steps are full of passengers.",
+        "delayMinutes": 1,
+        "fareBonus": 6
+      }
+    ]
+  },
+  "airport": {
+    "name": "Airfield",
+    "reports": [
+      {
+        "headline": "Arrivals bank landed",
+        "detail": "Three flights have reached the gate. The terminal taxi queue is moving quickly.",
+        "delayMinutes": 1,
+        "fareBonus": 9
+      },
+      {
+        "headline": "Runway road clear",
+        "detail": "A gap between flights has cleared the airport loop. Terminal access is open.",
+        "delayMinutes": 0,
+        "fareBonus": 0
+      },
+      {
+        "headline": "Terminal loop backed up",
+        "detail": "Coaches are loading on the arrivals level. Allow more time around the terminal.",
+        "delayMinutes": 4,
+        "fareBonus": 8
+      },
+      {
+        "headline": "Crew call at Hangar 2",
+        "detail": "The next crew rotation is here. The service entrance is busy with flight bags.",
+        "delayMinutes": 1,
+        "fareBonus": 6
+      },
+      {
+        "headline": "Last flight boarding",
+        "detail": "The final departure is making its boarding call. Airport-bound fares are rising.",
+        "delayMinutes": 2,
+        "fareBonus": 7
+      }
+    ]
+  },
+  "nightmarket": {
+    "name": "Night Market",
+    "reports": [
+      {
+        "headline": "Lantern market opens",
+        "detail": "The food stalls have lit their lanterns. Incoming fares are pooling at West Gate.",
+        "delayMinutes": 2,
+        "fareBonus": 6
+      },
+      {
+        "headline": "Arcade lane clear",
+        "detail": "Delivery vans are gone from Arcade Lane. Drivers have a free run to the market.",
+        "delayMinutes": 0,
+        "fareBonus": 0
+      },
+      {
+        "headline": "Parade on Lantern Row",
+        "detail": "A brass band is moving along Lantern Row. The cross streets can still take cabs.",
+        "delayMinutes": 4,
+        "fareBonus": 8
+      },
+      {
+        "headline": "Late show at the club",
+        "detail": "The band is finishing its encore. A line is forming at the north cab stand.",
+        "delayMinutes": 1,
+        "fareBonus": 5
+      },
+      {
+        "headline": "Market stalls packing",
+        "detail": "Shopkeepers are loading folding tables onto carts. Watch the narrow service lane.",
+        "delayMinutes": 3,
+        "fareBonus": 4
+      }
+    ]
+  },
+  "island": {
+    "name": "Pelican Island",
+    "reports": [
+      {
+        "headline": "Beach crowd heading in",
+        "detail": "The sea breeze has picked up. Visitors are leaving the boardwalk in groups.",
+        "delayMinutes": 2,
+        "fareBonus": 6
+      },
+      {
+        "headline": "Causeway fully open",
+        "detail": "Both lanes are running over the causeway. The island stands are quiet.",
+        "delayMinutes": 0,
+        "fareBonus": 0
+      },
+      {
+        "headline": "Marina regatta finished",
+        "detail": "Sailing crews are gathering outside the marina. Dispatch has raised island fares.",
+        "delayMinutes": 2,
+        "fareBonus": 8
+      },
+      {
+        "headline": "Causeway lane closure",
+        "detail": "The road crew is replacing a railing on the mainland approach. The queue is growing.",
+        "delayMinutes": 4,
+        "fareBonus": 7
+      },
+      {
+        "headline": "Pier lights switched on",
+        "detail": "The evening fair has opened at the pier. Island-bound calls are coming in steadily.",
+        "delayMinutes": 1,
+        "fareBonus": 5
+      }
+    ]
+  }
+}

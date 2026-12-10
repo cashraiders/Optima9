@@ -1,0 +1,12 @@
+{
+  "name": "redline-cab-dispatch",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "start": "node netlify/server/index.mjs",
+    "deploy": "node scripts/publish.mjs"
+  },
+  "dependencies": { "ws": "8.23.0" }
+}
