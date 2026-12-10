@@ -3,6 +3,6 @@
 <plist version="1.0">
 <dict>
     <key>DispatchURL</key>
-    <string></string>
+    <string>wss://taxi.taxilifes.com/radio/v1</string>
 </dict>
 </plist>
